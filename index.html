@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indore Invincibles | Command Center</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- LANDING PAGE -->
+    <section id="landing-page" class="view-section active">
+        <div class="video-background-placeholder"></div>
+        <div class="landing-content">
+            <h1 class="glow-text">INDORE INVINCIBLES</h1>
+            <h2 class="sub-headline">THE CLEAN SWEEP SPECIALISTS</h2>
+            <p class="usp">
+                Building the ultimate smart-cricket dynasty from the heart of India.<br>
+                Tactical Brilliance. Aggressive Gameplay. Clean Sweeps.
+            </p>
+            <button id="enter-command-center-btn" class="primary-btn">ACCESS COMMAND CENTER</button>
+        </div>
+    </section>
+
+    <!-- COMMAND CENTER -->
+    <section id="command-center" class="view-section">
+        <header class="main-header">
+            <div class="logo">INDORE INVINCIBLES <span>COMMAND CENTER</span></div>
+            <div class="nav-tabs">
+                <button class="tab-btn active" data-target="player-view">Player Identity</button>
+                <button class="tab-btn" data-target="simulator-view">Match Simulator</button>
+                <button class="tab-btn" data-target="identity-view">Team Identity</button>
+            </div>
+            <div class="live-tracker">
+                <div class="tracker-item">
+                    <span class="label">Current Form (L5)</span>
+                    <span class="value" id="team-form">W-W-L-W-W</span>
+                </div>
+                <div class="tracker-item">
+                    <span class="label">Team Power Index</span>
+                    <span class="value glow-text" id="team-power-index">88.5</span>
+                </div>
+            </div>
+        </header>
+
+        <div id="player-view" class="view-content active">
+            <div class="dashboard-layout">
+            
+            <!-- LEFT COLUMN: Roster & Analytics -->
+            <div class="left-col">
+                <div class="panel">
+                    <div class="panel-header">
+                        <h2>Roster & Analytics</h2>
+                    </div>
+                    <div class="player-list" id="player-list">
+                        <!-- Player List Items Injected via JS -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- MIDDLE COLUMN: Player Detail View -->
+            <div class="middle-col">
+                <div class="panel player-detail-panel" id="player-detail-panel">
+                    <div class="placeholder-msg">Select a player to view analytics</div>
+                    <!-- Details Injected via JS -->
+                </div>
+            </div>
+            
+            </div>
+        </div>
+
+        <div id="simulator-view" class="view-content hidden">
+            <div class="simulator-layout">
+            <div class="right-col">
+                <div class="panel challenge-panel">
+                    <div class="panel-header">
+                        <h2>Match Simulator</h2>
+                    </div>
+                    <div class="challenge-form">
+                        <label>Challenge Opponent</label>
+                        <select id="opponent-select">
+                            <option value="CSK">Chennai Super Kings (Power: 86)</option>
+                            <option value="MI">Mumbai Indians (Power: 89)</option>
+                            <option value="RCB">Royal Challengers Bangalore (Power: 85)</option>
+                            <option value="KKR">Kolkata Knight Riders (Power: 87)</option>
+                            <option value="RR">Rajasthan Royals (Power: 84)</option>
+                            <option value="GT">Gujarat Titans (Power: 88)</option>
+                        </select>
+                        
+                        <div class="prediction-box">
+                            <h4>Pre-Match AI Analysis</h4>
+                            <p id="pre-match-prediction">Select an opponent to view probability.</p>
+                        </div>
+
+                        <button id="simulate-match-btn" class="primary-btn pulse">SIMULATE MATCH</button>
+                    </div>
+
+                    <!-- Match Result Area -->
+                    <div id="match-result-area" class="match-result hidden">
+                        <h3>Match Result</h3>
+                        <div class="scoreboard">
+                            <div class="score-team">
+                                <span>Indore Invincibles</span>
+                                <strong id="indore-score">0</strong>
+                            </div>
+                            <div class="score-team">
+                                <span id="opponent-name">Opponent</span>
+                                <strong id="opponent-score">0</strong>
+                            </div>
+                        </div>
+                        <h2 id="match-winner-text" class="glow-text text-center"></h2>
+                        <div class="impact-player">
+                            <h4>Impact Player of the Match</h4>
+                            <p id="impact-player-text">-</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+        </div>
+
+        <div id="identity-view" class="view-content hidden">
+            <div class="identity-layout">
+                <div class="identity-panel">
+                    <h2 class="glow-text">Team Motto</h2>
+                    <p class="motto-text">"Victory through Strategy, Dominance through Discipline."</p>
+                </div>
+                <div class="identity-panel">
+                    <h2 class="glow-text">Team History</h2>
+                    <p>Founded with the vision to bring analytical rigor and relentless energy to the IPL, the Indore Invincibles represent the heart of India. Emerging as a powerhouse from Central India, the Invincibles have built a culture around "Clean Sweeps"—not just outscoring opponents, but outsmarting them. Their journey from a wildcard entry to a feared tactical juggernaut is a testament to their smart-cricket philosophy.</p>
+                </div>
+                <div class="identity-panel">
+                    <h2 class="glow-text">Team Anthem</h2>
+                    <p class="anthem-lyrics">
+                        <em>(Upbeat, pulsating drums)</em><br><br>
+                        From the heart of the nation, the roar begins!<br>
+                        We step on the field, and we play to win.<br>
+                        Tactical minds, with the fire of the streets,<br>
+                        Watch out world, for the Invincible sweep!<br><br>
+                        <strong>Chorus:</strong><br>
+                        Indore! Invincibles! We rise to the test!<br>
+                        Indore! Invincibles! Outsmarting the rest!
+                    </p>
+                </div>
+                <div class="identity-panel" style="display: flex; flex-direction: column; align-items: center;">
+                    <h2 class="glow-text">Team Kit</h2>
+                    <img src="jersey.jpeg" alt="Indore Invincibles Jersey" style="width: 100%; max-width: 300px; border-radius: 12px; border: 2px solid var(--glass-border); margin-top: 10px;">
+                    <p style="margin-top: 15px; text-align: center; font-size: 0.9rem; color: var(--text-muted);">The official armor of the Indore Invincibles. Neon blue and hot pink representing our tactical brilliance and explosive energy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
